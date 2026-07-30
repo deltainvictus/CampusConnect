@@ -7,10 +7,13 @@ import Feed from './pages/Feed'
 import Market from './pages/Market'
 import Roommates from './pages/Roommates'
 import Teammates from './pages/Teammates'
+import { Toaster } from 'react-hot-toast'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
     <>
+    <Toaster />
     <Navbar/>
     <Routes>
       <Route path='/' element={<Home/>}/>
@@ -19,6 +22,7 @@ const App = () => {
       <Route path='/Roommates' element={<Roommates/>}/>
       <Route path='/Teammates' element={<Teammates/>}/>
     </Routes>
+    <Footer/>
     </>
   )
 }
