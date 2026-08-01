@@ -2,12 +2,17 @@
 @import "tailwindcss";
 
 @theme{
-  --color-primary: #1d4ed8,
-  --color-primary-dull: #0039B5,
+  --color-primary: #1D4ED8;
+  --color-primary-dull: #0039B5;
 }
 
 *{
   font-family: "Montserrat", sans-serif;
   scrollbar-width: thin;
   scrollbar-color: #787777 #1e1e1e;
+}
+
+body{
+  color: #4b5563;
+  background-color: #f8f9fb;
 }
