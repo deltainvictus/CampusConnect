@@ -9,12 +9,14 @@ import Roommates from './pages/Roommates'
 import Teammates from './pages/Teammates'
 import { Toaster } from 'react-hot-toast'
 import Footer from './components/Footer'
+import HeroSection from './components/HeroSection'
 
 const App = () => {
   return (
     <>
     <Toaster />
     <Navbar/>
+    <HeroSection/>
     <Routes>
       <Route path='/' element={<Home/>}/>
       <Route path='/feed' element={<Feed/>}/>
