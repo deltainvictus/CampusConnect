@@ -16,7 +16,6 @@ const App = () => {
     <>
     <Toaster />
     <Navbar/>
-    <HeroSection/>
     <Routes>
       <Route path='/' element={<Home/>}/>
       <Route path='/feed' element={<Feed/>}/>
