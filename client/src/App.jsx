@@ -4,12 +4,13 @@ import Navbar from './components/Navbar'
 import { Route, Routes } from 'react-router-dom'
 import Home from './pages/Home'
 import Feed from './pages/Feed'
-import Market from './pages/Market'
+import Marketplace from "./pages/Marketplace";
 import Roommates from './pages/Roommates'
-import Teammates from './pages/Teammates'
+import Teams from "./pages/Teams";
 import { Toaster } from 'react-hot-toast'
 import Footer from './components/Footer'
 import HeroSection from './components/HeroSection'
+import Events from './pages/Events'
 
 const App = () => {
   return (
@@ -19,9 +20,10 @@ const App = () => {
     <Routes>
       <Route path='/' element={<Home/>}/>
       <Route path='/feed' element={<Feed/>}/>
-      <Route path='/market' element={<Market/>}/>
+      <Route path='/events' element={<Events />} />
+      <Route path="/marketplace" element={<Marketplace />} />
       <Route path='/roommates' element={<Roommates/>}/>
-      <Route path='/teammates' element={<Teammates/>}/>
+      <Route path="/teams" element={<Teams />} />
     </Routes>
     <Footer/>
     </>
